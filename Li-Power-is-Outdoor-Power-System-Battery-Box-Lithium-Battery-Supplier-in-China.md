@@ -3,7 +3,9 @@ Li power(Shenzhen) technology co., Ltd. located in Shenzhen, which is the most c
 Li Power is dedicated to the development, production & sales of outdoor power technology and products. Our core team has more than 10 years’ experience on outdoor power supply/electric power field, actively learning/absorbing developed outdoor power supply technology and demand from European, American & Australian market. Our products cover: Super large capacity portable outdoor power system, outdoor lithium battery, pure sine wave inverter, MPPT controller, foldable solar panel and solar blanket etc. Based on the characteristics of portable, high efficiency, high power and long service life of Li Power products, which are widely used in outdoor camping, RV, yacht, off-grid power system etc.
 
 •	**[battery box supplier](http://www.lipowertech.com/)**
+
 •	**[portable power station manufacturer](http://www.lipowertech.com/)**
+
 •	**[portable power generator China](http://www.lipowertech.com/)**
 
 ![](https://justpaste.it/img/small/1881807f9b343afbd87c64202ef2f608.jpg)
